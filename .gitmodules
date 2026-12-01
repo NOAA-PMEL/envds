@@ -1,0 +1,3 @@
+[submodule "envds-core"]
+	path = envds-core
+	url = https://github.com/NOAA-PMEL/envds-core.git
