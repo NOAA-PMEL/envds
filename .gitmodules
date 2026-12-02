@@ -1,3 +1,15 @@
 [submodule "envds-core"]
 	path = envds-core
 	url = https://github.com/NOAA-PMEL/envds-core.git
+[submodule "envds-system"]
+	path = envds-system
+	url = https://github.com/NOAA-PMEL/envds-system.git
+[submodule "envds-daq"]
+	path = envds-daq
+	url = https://github.com/NOAA-PMEL/envds-daq.git
+[submodule "envds-sampling"]
+	path = envds-sampling
+	url = https://github.com/NOAA-PMEL/envds-sampling.git
+[submodule "envds-envops"]
+	path = envds-envops
+	url = https://github.com/NOAA-PMEL/envds-envops.git
