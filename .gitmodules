@@ -13,3 +13,6 @@
 [submodule "envds-envops"]
 	path = envds-envops
 	url = https://github.com/NOAA-PMEL/envds-envops.git
+[submodule "envds-datasets"]
+	path = envds-datasets
+	url = https://github.com/NOAA-PMEL/envds-datasets.git
